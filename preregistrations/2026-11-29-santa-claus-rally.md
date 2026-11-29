@@ -1,6 +1,6 @@
 # Pre-registration — Research note 5: the Santa Claus rally
 
-Written 29 Nov 2026, 19:40 UTC, before any return in a December or January window was computed or
+Written 29 Nov 2026 (committed 19:28 UTC), before any return in a December or January window was computed or
 looked at. The only checks run so far: the equity file's date range (1990-07-02 to 2026-09-30) and row count.
 
 ## Why this test
