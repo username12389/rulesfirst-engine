@@ -3,7 +3,7 @@
 **Read the results:** [Rules First Research on Substack](https://shreyash2rulesfirst.substack.com/), starting with [I Ran 31 Trading Tests Like Drug Trials. Only One Passed](https://shreyash2rulesfirst.substack.com/p/i-ran-31-trading-tests-like-drug).
 
 A small Python engine for trading research that is hard to fool yourself with. It is the code behind the
-Rules First Research notes: 31 pre-registered tests, 1 pass.
+Rules First Research notes: 33 finished tests, 1 pass. Tests 32 and 33 have a public, dated rules file; tests 1 to 31 do not.
 
 ## What it does
 - **Backtests without look-ahead.** A signal decided at one close is traded at the next close; costs are charged on every change in position; cash earns the risk-free rate.
@@ -31,7 +31,7 @@ No market data is included. Use data you are licensed to use, and check whether 
 publishing results or charts derived from it.
 
 ## Contact
-Newsletter: https://shreyash2rulesfirst.substack.com/ · Site: https://username12389.github.io/rulesfirst-site/ · calakshayjain11@gmail.com
+Newsletter: https://shreyash2rulesfirst.substack.com/ · Site: https://username12389.github.io/rulesfirst-site/ · shreyashmaheshwari06@gmail.com
 
 ## Not advice
 This is research software. Nothing in it or produced by it is investment advice or a recommendation.
